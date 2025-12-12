@@ -1,0 +1,61 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="trangAdmin.css">
+</head>
+
+<body>
+    <div class="btnOut">
+        <button id="adminStats" type="button" onclick="window.location.href='thongkeAdmin.html'">Xem thống kê</button>
+        <button id="dangxuat" class="dangxuat" type="button">Đăng xuất</button>
+    </div>
+    <h1>Trang quản trị</h1>
+    <em>Xin chào anh yêu admin!</em>
+    <div class="cha">
+        <div class="con">
+            <h2>Thêm tài khoản mới</h2>
+            <table class="table1"> <!-- //table1 -->
+                <tr>
+                    <td><b>Tên tài khoản:</b> </td>
+                    <td><input id="tentk" type="text"></td>
+                </tr>
+                <tr>
+                    <td><b>Mật khẩu:</b> </td>
+                    <td><input id="tenmk" type="password"></td>
+                </tr>
+                <tr>
+                    <td><b>Vai trò</b></td>
+                    <td>
+                        <select id="role">
+                            <option value="admin">Admin</option>
+                            <option value="guess">Guess</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2"><button id="taotaikhoan" type="button">Tạo tài khoản</button></td>
+                </tr>
+                <tr>
+                    <td><em id="msger">Wait for creat account</em></td>
+                </tr>
+            </table>
+        </div>
+        <div class="con">
+            <h2>Danh sách tài khoản</h2>
+            <table class="table2"> <!-- //table2 -->
+                <tr>
+                    <th>Username</th>
+                    <th>Vai trò</th>
+                    <th>Ngày tạo</th>
+                    <th>Hành động</th>
+                </tr>
+            </table>
+        </div>
+    </div>
+</body>
+<script src="trangAdmin.js"></script>
+
+</html>

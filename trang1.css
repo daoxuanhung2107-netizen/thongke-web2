@@ -1,0 +1,65 @@
+body {
+    background-image: url("https://cdn-media.sforum.vn/storage/app/media/ctvseo_MH/H%C3%ACnh%20n%E1%BB%81n%20Arsenal/hinh-nen-arsenal-1.jpg");
+    background-repeat: repeat;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.cha {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.con {
+    width: 55vmin;
+    min-width: 500px;
+    max-width: 60vmin;
+    height: auto;
+    background-color: #a1032bc7;
+    border: 1vmin solid black;
+    border-radius: 2vmin;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.79);
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    margin-bottom: 0;
+}
+
+.chau {
+    min-height: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+input {
+    width: 50vmin;
+    height: 5vmin;
+    min-width: 400px;
+}
+
+h2 {
+    margin-bottom: 0;
+}
+
+h3,
+h2 {
+    color: white;
+}
+
+a {
+    color: rgb(255, 183, 0);
+}
+
+button {
+    border-radius: 1.5vmin;
+    height: 4vmin;
+    min-height: 20px;
+    background-color: rgb(255, 183, 0);
+    border-color: rgb(255, 183, 0);
+    z-index: 3;
+    color: black
+}

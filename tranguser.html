@@ -1,0 +1,77 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="tranguser.css">
+</head>
+
+<body>
+    <div class="btnOut">
+        <button id="userStats" type="button" onclick="window.location.href='thongkeUser.html'">Thống kê của tôi</button>
+        <button id="dangxuat" class="dangxuat" type="button">Đăng xuất</button>
+    </div>
+    <h1>Trang user</h1>
+    <em>Xin chào anh yêu user!</em>
+    <div class="cha">
+        <div class="con">
+            <h2>Thêm/sửa nội dung</h2>
+            <table class="table1"> <!-- //table1 -->
+                <tr>
+                    <td><b>Tiêu đề:</b> </td>
+                    <td><input id="tieude" type="text"></td>
+                </tr>
+                <tr>
+                    <td><b>Chủ đề:</b> </td>
+                    <td><input id="chude" type="text" placeholder="VD: Công nghệ"></td>
+                </tr>
+                <tr>
+                    <td><b>Mô tả ngắn:</b> </td>
+                    <td><input id="mota" type="text"></td>
+                </tr>
+                <tr>
+                    <td><b>Quyền hiển thị</b></td>
+                    <td>
+                        <select id="status">
+                            <option value="congkhai">Công khai</option>
+                            <option value="riengtu">Riêng tư</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><b>Nội dung chi tiết</b> </td>
+                    <td>
+                        <textarea cols="50%" rows="5px" id="content"></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <button id="luunoidung" type="button">Lưu nội dung</button>
+                        <button id="lammoi" type="button">Làm mới</button>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div class="con">
+            <h2>Danh sách bài viết</h2>
+            <table class="table2">
+                <tr>
+                    <td>
+                        <h3>tk5_ndung</h3>
+                        <p>day la ndung tk3</p>
+                        <span>Chu de: tk5_CN</span>
+                        <span>12/2/2025, 11:30:21pm</span>
+                        <span>Rieng tu</span>
+                        <span class="likeBtn" data-id="${p.id}" style="cursor:pointer; color:red;">❤️ ${p.likes.length}</span>
+                        <span class="cmtBtn" data-id="${p.id}" style="cursor:pointer;">💬 ${p.comments.length}</span>
+
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </div>
+</body>
+<script src="tranguser.js"></script>
+
+</html>
